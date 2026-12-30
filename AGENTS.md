@@ -23,7 +23,7 @@ Generates revision material for master's courses: detailed notes, flashcards, MC
 
 ## Running and verifying
 
-Run from `revisio/`.
+Run from the repository root.
 
 - Install: `npm ci`
 - Build: `npm run build` (`vite build`)
@@ -36,7 +36,7 @@ Run from `revisio/`.
 - End to end: `npm run test:e2e` (`playwright test`)
 - Never call the real Claude in tests or CI, it spends the subscription: use synthetic recorded responses and a synthetic course.
 - CI runs on Linux, so PowerPoint, Edge and Windows notification integration tests are skipped there: run them locally before a PR that touches those adapters.
-- The `revisio` CI workflow is not a required check: confirm it is green before merging a PR that touches `revisio/`.
+- The `revisio` CI workflow is not a required check: confirm it is green before merging a PR.
 
 ## Conventions that differ from defaults
 
@@ -44,7 +44,7 @@ Run from `revisio/`.
 
 ## Known pitfalls
 
-- Start Claude Code sessions in `revisio/`, not the repository root: the BMAD skills in `.claude/skills/` are not loaded otherwise.
+- Start Claude Code sessions in the repository root: the BMAD skills in `.claude/skills/` are not loaded otherwise.
 
 <!-- /bmad:context -->
 

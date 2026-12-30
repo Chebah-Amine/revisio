@@ -421,35 +421,34 @@ Versions publiées sur npm le 2026-12-22. Le `package-lock.json` d'E01 les fige.
 **Arborescence**
 
 ```text
-local-ai-tools/
-├── .github/workflows/revisio.yml   CI, à la racine du dépôt
-└── revisio/
-    ├── package.json, package-lock.json, tsconfig.json
-    ├── biome.json, vite.config.ts, playwright.config.ts
-    ├── revisio.config.json         modèles, effort, plafonds
-    ├── index.html
-    ├── revisio.bat                 ouvre l'application en un double-clic
-    ├── prompts/                    une consigne par étape
-    ├── _bmad-output/               documents, dont DESIGN.md (AD-16)
-    ├── src/
-    │   ├── format/                 schémas Zod, registre, jetons du design, wrapDiagram
-    │   ├── generation/
-    │   │   ├── main.ts             commande generate, assemble les adaptateurs
-    │   │   ├── steps/              une étape par support, plus chapters
-    │   │   ├── checks/             contrôles purs
-    │   │   └── adapters/           claude, pptx, pdf, powerpoint, edge, windows
-    │   ├── server/main.ts
-    │   └── ui/                     un dossier par support
-    ├── tests/                      miroir de src/, fixtures/ synthétiques
-    ├── e2e/                        parcours critiques
-    ├── cours/                      hors git, sources
-    ├── work/                       hors git, textes, images, journaux ; maquettes dans _design/
-    └── content/                    hors git, données au format fixe
-        └── <course-slug>/
-            ├── course.json         titre, langue, documents, diapos, chapitres
-            ├── course.status.json  dernière détection, tokens
-            ├── runs.json           empreintes git de src/ui et src/format par exécution
-            └── <chapter-id>/       <support>.json, <support>.status.json
+revisio/
+├── .github/workflows/revisio.yml   CI
+├── package.json, package-lock.json, tsconfig.json
+├── biome.json, vite.config.ts, playwright.config.ts
+├── revisio.config.json         modèles, effort, plafonds
+├── index.html
+├── revisio.bat                 ouvre l'application en un double-clic
+├── prompts/                    une consigne par étape
+├── _bmad-output/               documents, dont DESIGN.md (AD-16)
+├── src/
+│   ├── format/                 schémas Zod, registre, jetons du design, wrapDiagram
+│   ├── generation/
+│   │   ├── main.ts             commande generate, assemble les adaptateurs
+│   │   ├── steps/              une étape par support, plus chapters
+│   │   ├── checks/             contrôles purs
+│   │   └── adapters/           claude, pptx, pdf, powerpoint, edge, windows
+│   ├── server/main.ts
+│   └── ui/                     un dossier par support
+├── tests/                      miroir de src/, fixtures/ synthétiques
+├── e2e/                        parcours critiques
+├── cours/                      hors git, sources
+├── work/                       hors git, textes, images, journaux ; maquettes dans _design/
+└── content/                    hors git, données au format fixe
+    └── <course-slug>/
+        ├── course.json         titre, langue, documents, diapos, chapitres
+        ├── course.status.json  dernière détection, tokens
+        ├── runs.json           empreintes git de src/ui et src/format par exécution
+        └── <chapter-id>/       <support>.json, <support>.status.json
 ```
 
 **Entités**
